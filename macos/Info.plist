@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleExecutable</key><string>hen</string>
+	<key>CFBundleIdentifier</key><string>app.hen.dictation</string>
+	<key>CFBundleName</key><string>Hen</string>
+	<key>CFBundleDisplayName</key><string>Hen</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleIconFile</key><string>Hen</string>
+	<key>CFBundleVersion</key><string>0</string>
+	<key>CFBundleShortVersionString</key><string>0.0.0</string>
+	<key>LSMinimumSystemVersion</key><string>15.0</string>
+	<key>LSUIElement</key><true/>
+	<key>CFBundleURLTypes</key>
+	<array><dict>
+		<key>CFBundleURLName</key><string>app.hen.dictation</string>
+		<key>CFBundleURLSchemes</key><array><string>hen</string></array>
+	</dict></array>
+	<key>NSMicrophoneUsageDescription</key><string>Hen listens when you start dictation.</string>
+	<key>NSAccessibilityUsageDescription</key><string>Hen uses Accessibility to enter dictated text in the active app.</string>
+	<key>NSAppleEventsUsageDescription</key><string>Hen uses Apple Events to read and insert the text at your dictation cursor.</string>
+</dict>
+</plist>
