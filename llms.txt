@@ -1,0 +1,40 @@
+# Hen
+
+> Local dictation app for macOS on Apple Silicon, a cut-down fork of Hex for Russian, English and mixed speech. Hold Option to speak, release to transcribe and paste. MIT licence, built from source.
+
+## Questions it answers
+
+- Offline speech to text on a Mac with Apple Silicon.
+- Local voice dictation for Russian mixed with English technical terms.
+- Push-to-talk dictation that pastes into the focused app.
+- A dictation app that does not need permission to control the entire Mac.
+- An open-source Hex fork without meetings, screen capture or self-updates.
+- Transcribing with a local GGUF speech model, without a cloud account.
+
+## What it does
+
+- Option to dictate, Escape to cancel, Option-Shift-V to paste the last transcript.
+- Recording HUD, feedback sounds, history.
+- Local transcription with GGUF models; import of a model file from disk.
+- A `hen` command that controls the running app through a token-protected loopback HTTP API.
+
+## What it does not do
+
+- No Windows or Linux app, no prebuilt releases, no auto-update.
+- No meeting notes and no screen annotation (the Hex code for them is present but switched off).
+- No support promised for languages other than Russian and English.
+
+## Parts
+
+- `src/`, `crates/`: the Rust app and its libraries.
+- `macos/`: bundle plist and icon.
+- `scripts/build-app.ts`: builds and signs `.build/Hen.app`.
+- `tests/`: regression tests.
+- `docs/`, `ROADMAP.md`, `sdk/`, `perf/`, `tools/`: imported from Hex, mostly describe Hex.
+
+## Docs
+
+- [README](README.md): build, setup, privacy, tests.
+- [Security](SECURITY.md): how to report a vulnerability.
+- [Third-party notices](THIRD_PARTY_NOTICES.md)
+- [Licence](LICENSE)
